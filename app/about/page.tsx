@@ -23,7 +23,7 @@ export default function AboutPage() {
       {/* ── HERO ── */}
       <section style={{ padding: '6rem 0 3rem' }}>
         <div className="container-x">
-          <div style={{ display: 'grid', gridTemplateColumns: '1fr 1.2fr', gap: '5rem', alignItems: 'start' }}>
+          <div className="stack-mobile" style={{ display: 'grid', gridTemplateColumns: '1fr 1.2fr', gap: '5rem', alignItems: 'start' }}>
             <div>
               <div className="eyebrow">About Moskeye</div>
               <h1 style={{ fontSize: 'clamp(2.25rem, 5vw, 3.5rem)', lineHeight: 1.05, margin: '1rem 0 0' }}>
@@ -45,7 +45,7 @@ export default function AboutPage() {
       {/* ── STATS ── */}
       <section style={{ padding: '3rem 0 5rem' }}>
         <div className="container-x">
-          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(180px, 1fr))', gap: 0, borderTop: '1px solid var(--slate-200)', borderBottom: '1px solid var(--slate-200)' }}>
+          <div className="stats-grid" style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(180px, 1fr))', gap: 0, borderTop: '1px solid var(--slate-200)', borderBottom: '1px solid var(--slate-200)' }}>
             {stats.map(({ label, value, sub, small, last }, i) => (
               <div
                 key={label}
@@ -70,7 +70,7 @@ export default function AboutPage() {
       {/* ── HOW WE WORK ── */}
       <section className="bg-tint" style={{ padding: '6rem 0', borderTop: '1px solid var(--slate-200)', borderBottom: '1px solid var(--slate-200)' }}>
         <div className="container-x">
-          <div style={{ display: 'grid', gridTemplateColumns: '1fr 2fr', gap: '4rem', marginBottom: '3rem' }}>
+          <div className="stack-mobile" style={{ display: 'grid', gridTemplateColumns: '1fr 2fr', gap: '4rem', marginBottom: '3rem' }}>
             <div>
               <div className="eyebrow">How we work</div>
               <h2 style={{ fontSize: '2rem', lineHeight: 1.1, margin: '0.75rem 0 0' }}>Principles we hold to.</h2>
@@ -102,7 +102,7 @@ export default function AboutPage() {
             </h2>
           </div>
 
-          <div style={{ display: 'grid', gridTemplateColumns: '1fr 2fr', gap: '3rem', alignItems: 'start', border: '1px solid var(--slate-200)', borderRadius: '12px', padding: '2.5rem' }}>
+          <div className="stack-mobile" style={{ display: 'grid', gridTemplateColumns: '1fr 2fr', gap: '3rem', alignItems: 'start', border: '1px solid var(--slate-200)', borderRadius: '12px', padding: '2.5rem' }}>
             <div style={{ aspectRatio: '1', background: 'repeating-linear-gradient(45deg, var(--slate-100), var(--slate-100) 8px, var(--slate-50) 8px, var(--slate-50) 16px)', borderRadius: '8px', border: '1px solid var(--slate-200)', display: 'flex', alignItems: 'center', justifyContent: 'center', minHeight: '220px' }}>
               <span className="mono" style={{ fontSize: '11px', color: 'var(--slate-400)', textTransform: 'uppercase', letterSpacing: '0.14em' }}>
                 [ founder portrait ]
@@ -142,7 +142,7 @@ export default function AboutPage() {
       {/* ── LOCATION ── */}
       <section className="bg-deep" style={{ padding: '5rem 0' }}>
         <div className="container-x">
-          <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '4rem', alignItems: 'center' }}>
+          <div className="stack-mobile" style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '4rem', alignItems: 'center' }}>
             <div>
               <div className="eyebrow">Headquartered in</div>
               <h2 style={{ fontSize: '3rem', lineHeight: 1.05, margin: '0.75rem 0 1.25rem', color: '#fff' }}>

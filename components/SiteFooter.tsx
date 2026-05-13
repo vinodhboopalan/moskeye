@@ -6,6 +6,7 @@ export default function SiteFooter() {
     <footer className="site-footer">
       <div className="container-x">
         <div
+          className="footer-grid"
           style={{
             display: 'grid',
             gridTemplateColumns: '2fr 1fr 1fr 1fr',

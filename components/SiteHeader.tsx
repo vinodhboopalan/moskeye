@@ -34,7 +34,7 @@ export default function SiteHeader() {
           ))}
         </nav>
 
-        <Link href="/contact" className="btn btn-primary" style={{ padding: '0.55rem 1rem', fontSize: '14px' }}>
+        <Link href="/contact" className="btn btn-primary header-cta" style={{ padding: '0.55rem 1rem', fontSize: '14px' }}>
           Start a project →
         </Link>
       </div>

@@ -21,7 +21,7 @@ export default function ContactForms() {
     <section style={{ padding: '2rem 0 5rem' }}>
       <div className="container-x">
         {/* Tab nav */}
-        <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '1rem', marginBottom: '2rem' }}>
+        <div className="stack-mobile" style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '1rem', marginBottom: '2rem' }}>
           <a href="#customers" className="contact-tab-link">
             <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
               <div>
@@ -43,7 +43,7 @@ export default function ContactForms() {
         </div>
 
         {/* ── Customer intake ── */}
-        <div id="customers" style={{ display: 'grid', gridTemplateColumns: '1fr 1.5fr', gap: '3rem', padding: '3rem 0', borderTop: '1px solid var(--slate-200)' }}>
+        <div id="customers" className="stack-mobile" style={{ display: 'grid', gridTemplateColumns: '1fr 1.5fr', gap: '3rem', padding: '3rem 0', borderTop: '1px solid var(--slate-200)' }}>
           <div>
             <div className="mono" style={{ fontSize: '11px', color: 'var(--slate-400)', textTransform: 'uppercase', letterSpacing: '0.14em' }}>01 / Customers</div>
             <h2 style={{ fontSize: '1.75rem', lineHeight: 1.15, margin: '0.75rem 0 1rem' }}>Start a project</h2>
@@ -63,7 +63,7 @@ export default function ContactForms() {
               onSubmit={(e) => { e.preventDefault(); setCustomerSent(true) }}
               style={{ border: '1px solid var(--slate-200)', borderRadius: '12px', padding: '2rem', background: 'var(--slate-50)' }}
             >
-              <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '1rem' }}>
+              <div className="form-grid" style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '1rem' }}>
                 <div>
                   <label className="label" htmlFor="c-name">Name</label>
                   <input className="input" id="c-name" name="name" type="text" required />
@@ -73,7 +73,7 @@ export default function ContactForms() {
                   <input className="input" id="c-company" name="company" type="text" required />
                 </div>
               </div>
-              <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '1rem', marginTop: '1rem' }}>
+              <div className="form-grid" style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '1rem', marginTop: '1rem' }}>
                 <div>
                   <label className="label" htmlFor="c-email">Email</label>
                   <input className="input" id="c-email" name="email" type="email" required />
@@ -105,7 +105,7 @@ export default function ContactForms() {
         </div>
 
         {/* ── Partner intake ── */}
-        <div id="partners" style={{ display: 'grid', gridTemplateColumns: '1fr 1.5fr', gap: '3rem', padding: '3rem 0', borderTop: '1px solid var(--slate-200)' }}>
+        <div id="partners" className="stack-mobile" style={{ display: 'grid', gridTemplateColumns: '1fr 1.5fr', gap: '3rem', padding: '3rem 0', borderTop: '1px solid var(--slate-200)' }}>
           <div>
             <div className="mono" style={{ fontSize: '11px', color: 'var(--slate-400)', textTransform: 'uppercase', letterSpacing: '0.14em' }}>02 / Partners</div>
             <h2 style={{ fontSize: '1.75rem', lineHeight: 1.15, margin: '0.75rem 0 1rem' }}>Partner with Moskeye</h2>
@@ -126,7 +126,7 @@ export default function ContactForms() {
               onSubmit={(e) => { e.preventDefault(); setPartnerSent(true) }}
               style={{ border: '1px solid var(--slate-200)', borderRadius: '12px', padding: '2rem' }}
             >
-              <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '1rem' }}>
+              <div className="form-grid" style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '1rem' }}>
                 <div>
                   <label className="label" htmlFor="p-name">Your name</label>
                   <input className="input" id="p-name" name="name" type="text" required />
@@ -136,7 +136,7 @@ export default function ContactForms() {
                   <input className="input" id="p-firm" name="firm" type="text" required />
                 </div>
               </div>
-              <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '1rem', marginTop: '1rem' }}>
+              <div className="form-grid" style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '1rem', marginTop: '1rem' }}>
                 <div>
                   <label className="label" htmlFor="p-email">Email</label>
                   <input className="input" id="p-email" name="email" type="email" required />

@@ -26,7 +26,7 @@ export default function HomePage() {
             </Link>
           </div>
 
-          <div style={{ marginTop: '5rem', display: 'flex', flexWrap: 'wrap', gap: '2.5rem 3rem', justifyContent: 'center', alignItems: 'center', opacity: 0.85 }}>
+          <div className="specialty-strip" style={{ marginTop: '5rem', display: 'flex', flexWrap: 'wrap', gap: '2.5rem 3rem', justifyContent: 'center', alignItems: 'center', opacity: 0.85 }}>
             <span className="mono" style={{ fontSize: '12px', color: 'var(--slate-400)', textTransform: 'uppercase', letterSpacing: '0.18em' }}>Specialties</span>
             <span className="mono" style={{ fontSize: '13px', color: 'var(--slate-700)' }}>Analog / Mixed-Signal</span>
             <span style={{ width: '4px', height: '4px', borderRadius: '50%', background: 'var(--slate-300)' }} />
@@ -42,7 +42,7 @@ export default function HomePage() {
       {/* ── WHY MOSKEA ── */}
       <section className="bg-tint" style={{ padding: '6rem 0', borderTop: '1px solid var(--slate-200)', borderBottom: '1px solid var(--slate-200)' }}>
         <div className="container-x">
-          <div style={{ display: 'grid', gridTemplateColumns: '1fr 2fr', gap: '4rem', alignItems: 'start', marginBottom: '3.5rem' }}>
+          <div className="stack-mobile" style={{ display: 'grid', gridTemplateColumns: '1fr 2fr', gap: '4rem', alignItems: 'start', marginBottom: '3.5rem' }}>
             <div>
               <div className="eyebrow">01 / Why Moskeye</div>
               <h2 style={{ fontSize: '2.25rem', lineHeight: 1.1, margin: '0.75rem 0 0' }}>
@@ -73,7 +73,7 @@ export default function HomePage() {
       {/* ── WHAT WE DELIVER ── */}
       <section style={{ padding: '6rem 0' }}>
         <div className="container-x">
-          <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '4rem', alignItems: 'end', marginBottom: '2.5rem' }}>
+          <div className="stack-mobile" style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '4rem', alignItems: 'end', marginBottom: '2.5rem' }}>
             <div>
               <div className="eyebrow">02 / What we deliver</div>
               <h2 style={{ fontSize: '2.25rem', lineHeight: 1.1, margin: '0.75rem 0 0' }}>A focused set of services.</h2>
@@ -126,7 +126,7 @@ export default function HomePage() {
       {/* ── PARTNER TEASER ── */}
       <section className="bg-deep" style={{ padding: '5rem 0' }}>
         <div className="container-x">
-          <div style={{ display: 'grid', gridTemplateColumns: '1.4fr 1fr', gap: '4rem', alignItems: 'center' }}>
+          <div className="stack-mobile" style={{ display: 'grid', gridTemplateColumns: '1.4fr 1fr', gap: '4rem', alignItems: 'center' }}>
             <div>
               <div className="eyebrow">03 / For design partners</div>
               <h2 style={{ fontSize: '2.1rem', lineHeight: 1.15, margin: '0.75rem 0 1rem' }}>

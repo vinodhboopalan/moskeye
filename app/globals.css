@@ -279,3 +279,53 @@ footer.site-footer a:hover { color: var(--slate-900); }
   .service-row .row-action { grid-column: 1 / -1; padding-left: 3rem; }
   body { font-size: 16px; }
 }
+
+/* ─── Mobile layout ─── */
+@media (max-width: 768px) {
+  /* Reduce section vertical padding */
+  section { padding-top: 3rem !important; padding-bottom: 3rem !important; }
+
+  /* Stack any two-column grid to single column */
+  .stack-mobile {
+    grid-template-columns: 1fr !important;
+    gap: 2rem !important;
+  }
+  /* Remove side borders when columns stack */
+  .stack-mobile > * { border-right: none !important; }
+
+  /* Form field pairs (name/email rows) stack vertically */
+  .form-grid {
+    grid-template-columns: 1fr !important;
+    gap: 0.75rem !important;
+  }
+
+  /* Footer: collapse to 2 columns */
+  .footer-grid {
+    grid-template-columns: 1fr 1fr !important;
+    gap: 2rem !important;
+    padding-bottom: 2rem !important;
+  }
+
+  /* Hide header CTA button — nav is already hidden */
+  .header-cta { display: none !important; }
+
+  /* Stats bar: stack vertically with dividers */
+  .stats-grid { grid-template-columns: 1fr !important; }
+  .stats-grid > * {
+    border-right: none !important;
+    padding: 1.25rem 0 !important;
+    border-bottom: 1px solid var(--slate-200);
+  }
+  .stats-grid > *:last-child { border-bottom: none !important; }
+
+  /* Hero specialty strip spacing */
+  .specialty-strip { margin-top: 2.5rem !important; gap: 1rem 1.5rem !important; }
+
+  /* Service rows: hide action link, handled by card click */
+  .service-row { gap: 1rem; }
+}
+
+@media (max-width: 480px) {
+  /* Footer: collapse to single column on small phones */
+  .footer-grid { grid-template-columns: 1fr !important; }
+}

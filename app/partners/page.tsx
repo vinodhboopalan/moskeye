@@ -77,7 +77,7 @@ export default function PartnersPage() {
       {/* ── VALUE PROP ── */}
       <section style={{ padding: '4rem 0' }}>
         <div className="container-x">
-          <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '1rem', border: '1px solid var(--slate-200)', borderRadius: '12px', overflow: 'hidden' }}>
+          <div className="stack-mobile" style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '1rem', border: '1px solid var(--slate-200)', borderRadius: '12px', overflow: 'hidden' }}>
             <div style={{ padding: '2.5rem', borderRight: '1px solid var(--slate-200)' }}>
               <div className="mono" style={{ fontSize: '11px', color: 'var(--slate-400)', textTransform: 'uppercase', letterSpacing: '0.14em' }}>What we bring</div>
               <h3 style={{ fontSize: '1.3rem', margin: '0.75rem 0 1.25rem' }}>Moskeye contributes</h3>
@@ -115,7 +115,7 @@ export default function PartnersPage() {
       {/* ── PARTNERSHIP MODELS ── */}
       <section id="models" className="bg-tint" style={{ padding: '6rem 0', borderTop: '1px solid var(--slate-200)', borderBottom: '1px solid var(--slate-200)' }}>
         <div className="container-x">
-          <div style={{ display: 'grid', gridTemplateColumns: '1fr 1.5fr', gap: '4rem', marginBottom: '3rem' }}>
+          <div className="stack-mobile" style={{ display: 'grid', gridTemplateColumns: '1fr 1.5fr', gap: '4rem', marginBottom: '3rem' }}>
             <div>
               <div className="eyebrow">Partnership models</div>
               <h2 style={{ fontSize: '2.25rem', lineHeight: 1.1, margin: '0.75rem 0 0' }}>Four ways we work together.</h2>
@@ -141,7 +141,7 @@ export default function PartnersPage() {
       {/* ── WHO WE'RE LOOKING FOR ── */}
       <section style={{ padding: '6rem 0' }}>
         <div className="container-x">
-          <div style={{ display: 'grid', gridTemplateColumns: '1fr 1.5fr', gap: '4rem' }}>
+          <div className="stack-mobile" style={{ display: 'grid', gridTemplateColumns: '1fr 1.5fr', gap: '4rem' }}>
             <div>
               <div className="eyebrow">Who we&apos;re looking for</div>
               <h2 style={{ fontSize: '2rem', lineHeight: 1.1, margin: '0.75rem 0 1rem' }}>
@@ -169,7 +169,7 @@ export default function PartnersPage() {
       {/* ── HOW IT STARTS ── */}
       <section className="bg-deep" style={{ padding: '6rem 0' }}>
         <div className="container-x">
-          <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '4rem', alignItems: 'start' }}>
+          <div className="stack-mobile" style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '4rem', alignItems: 'start' }}>
             <div>
               <div className="eyebrow">How it starts</div>
               <h2 style={{ fontSize: '2.25rem', lineHeight: 1.1, margin: '0.75rem 0 1.25rem', color: '#fff' }}>

@@ -101,7 +101,7 @@ export default function ServicesPage() {
       {/* ── ENGAGEMENT / C2C ── */}
       <section className="bg-tint" style={{ padding: '5rem 0', borderTop: '1px solid var(--slate-200)', borderBottom: '1px solid var(--slate-200)' }}>
         <div className="container-x">
-          <div style={{ display: 'grid', gridTemplateColumns: '1fr 1.4fr', gap: '4rem' }}>
+          <div className="stack-mobile" style={{ display: 'grid', gridTemplateColumns: '1fr 1.4fr', gap: '4rem' }}>
             <div>
               <div className="eyebrow">Engagement</div>
               <h2 style={{ fontSize: '2rem', lineHeight: 1.1, margin: '0.75rem 0 0' }}>How we work together.</h2>
