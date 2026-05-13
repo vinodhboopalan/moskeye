@@ -280,6 +280,56 @@ footer.site-footer a:hover { color: var(--slate-900); }
   body { font-size: 16px; }
 }
 
+/* ─── Hamburger button ─── */
+.mobile-menu-btn {
+  display: none;
+  align-items: center;
+  justify-content: center;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 0.4rem;
+  color: var(--slate-900);
+  border-radius: 6px;
+  transition: background 160ms ease;
+}
+.mobile-menu-btn:hover { background: var(--slate-100); }
+
+/* ─── Mobile nav dropdown ─── */
+.mobile-nav {
+  display: none;
+  position: fixed;
+  top: 69px;
+  left: 0;
+  right: 0;
+  z-index: 49;
+  flex-direction: column;
+  background: rgba(255,255,255,0.97);
+  backdrop-filter: saturate(180%) blur(16px);
+  -webkit-backdrop-filter: saturate(180%) blur(16px);
+  border-bottom: 1px solid var(--slate-200);
+  padding: 1rem 1.5rem 1.5rem;
+  animation: mobileNavIn 150ms ease;
+}
+.mobile-nav-link {
+  display: block;
+  padding: 0.85rem 0;
+  font-size: 1.05rem;
+  font-weight: 500;
+  color: var(--slate-700);
+  border-bottom: 1px solid var(--slate-100);
+  transition: color 160ms ease;
+  text-decoration: none;
+}
+.mobile-nav-link:hover { color: var(--slate-900); }
+.mobile-nav-link.active { color: var(--slate-900); }
+.mobile-nav-link:last-of-type { border-bottom: none; }
+
+@keyframes mobileNavIn {
+  from { opacity: 0; transform: translateY(-6px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
 /* ─── Mobile layout ─── */
 @media (max-width: 768px) {
   /* Reduce section vertical padding */
@@ -306,8 +356,10 @@ footer.site-footer a:hover { color: var(--slate-900); }
     padding-bottom: 2rem !important;
   }
 
-  /* Hide header CTA button — nav is already hidden */
+  /* Hide desktop CTA, show hamburger + mobile nav */
   .header-cta { display: none !important; }
+  .mobile-menu-btn { display: flex !important; }
+  .mobile-nav { display: flex; }
 
   /* Stats bar: stack vertically with dividers */
   .stats-grid { grid-template-columns: 1fr !important; }
